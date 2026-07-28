@@ -113,6 +113,21 @@ th, td {
   border-radius: 10px;
 }
 .logo-img {
-  width: 100px;   /* logo jitna chhota */
-  height: auto;   /* proportion maintain karega */
+  width: 100px;   
+  height: auto;   
+}
+.ipl-section {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    margin: 40px 0;
+}
+.ipl-section img {
+    width: 100px;
+    cursor: pointer;
+    transition: transform 0.3s;
+}
+.ipl-section img:hover {
+    transform: scale(1.2);
 }

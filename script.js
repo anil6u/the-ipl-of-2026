@@ -25,7 +25,36 @@ if (searchBox) {
 }
 
 // Show team details
-function showTeamDetails(teamName) {
-  const details = document.getElementById('teamDetails');
-  details.innerHTML = `<h3>${teamName}</h3><p>Details about ${teamName} will appear here (players, stats, etc.).</p>`;
+function showTeam(team) {
+    let info = "";
+    switch(team) {
+        case "CSK":
+            info = "Chennai Super Kings: 5-time IPL champions.";
+            break;
+        case "DC":
+            info = "Delhi Capitals: Young squad with strong batting.";
+            break;
+        case "GT":
+            info = "Gujarat Titans: 2022 champions, known for balanced team.";
+            break;
+        case "RR":
+            info = "Rajasthan Royals: First IPL champions in 2008.";
+            break;
+        case "MI":
+            info = "Mumbai Indians: 5-time IPL winners.";
+            break;
+        case "LSG":
+            info = "Lucknow Super Giants: New franchise with aggressive style.";
+            break;
+        case "PK":
+            info = "Punjab Kings: Known for explosive batting.";
+            break;
+        case "SRH":
+            info = "Sunrisers Hyderabad: Strong bowling attack.";
+            break;
+        case "RCB":
+            info = "Royal Challengers Bangalore: Virat Kohli’s team.";
+            break;
+    }
+    document.getElementById("team-info").innerText = info;
 }
